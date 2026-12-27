@@ -1,0 +1,5 @@
+FIRE,i02,these roads of flame are catching on fire,10.0,5,RESOLVED,u02,10.0,true
+MEDICAL,i01,med,10.0,4,RESOLVED,u01,2,1
+SEARCH,i04,searching,5.0,3,RESOLVED,u04,1,10.0
+INFRASTRUCTURE,i03,infra,5.0,3,RESOLVED,u03,100,true
+FLOOD,i05,flooding,5.0,4,RESOLVED,u05,2,4.0
